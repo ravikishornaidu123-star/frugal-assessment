@@ -1,0 +1,11 @@
+{
+  "name": "q1-canvas-race",
+  "private": true,
+  "scripts": {
+    "test": "node runner.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0",
+    "ws": "^8.18.0"
+  }
+}
